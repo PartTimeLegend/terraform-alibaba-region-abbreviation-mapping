@@ -20,7 +20,7 @@ jobs:
           fetch-depth: '0'
 
       - name: Validate Terraform Files
-        uses: devops-infra/action-tflint@v1.0.5
+        uses: devops-infra/action-tflint@v1.0.6
         with:
           tflint_path: "."
 
